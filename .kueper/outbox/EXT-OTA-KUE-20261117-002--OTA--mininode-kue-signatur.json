@@ -1,0 +1,12 @@
+{
+  "target": "OTA",
+  "title": "Signatur KUE-SCI-0232-2026-DE in OTA-REQ-20261117-002 nachtragen und OTA-TEC-0126 kürzen",
+  "reason": "EXT-OTA-KUE-20261117-002 ist umgesetzt: Die werkneutralen Realanker verteilter und kooperativer Robotik liegen jetzt als KUE-SCI-0232-2026-DE in kueper.com (src/content/kue/sci/kue-sci-0232-2026-de.md).",
+  "requested_change": "In overtime-archive.org/external-tasks/open/OTA-REQ-20261117-002-mininode-bruecke.md die Signatur KUE-SCI-0232-2026-DE eintragen und OTA-TEC-0126-2026-DE danach auf die MiniNode-Brücke kürzen (MiniNode-Anschlüsse, Evidenzmatrix MiniNode r1, Beziehung zu KUEPER Engineering, Reifeweg), für die Realanker auf KUE-SCI-0232 verweisen. Dabei die Korrekturen aus KUE-SCI-0232 übernehmen: CADRE Start Anfang 2027 (Technologiedemonstration), Gravis ohne 'Dutzende Baustellen', OFFSET-Zielgröße 250 nicht belegt, MRTA-Quelle 8 durch Aziz et al. 2022 (DOI 10.1007/s43154-022-00087-4) ersetzt.",
+  "expected_result": "OTA-TEC-0126 verweist für den Realteil auf KUE-SCI-0232-2026-DE; keine doppelte Fassung der Realanker im OTA. KUEPER-Engineering-Verweise (ENG-SYS-MININODE-0001, ENG-ROADMAP-MININODE-0001) können über den normalen Request-Fluss auf KUE-SCI-0232 umgestellt werden.",
+  "priority": "low",
+  "cost_policy": "normal",
+  "estimated_effort": "low",
+  "depth": 1,
+  "affects": ["OTA", "KUE", "ENG"]
+}
