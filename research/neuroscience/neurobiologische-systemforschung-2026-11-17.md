@@ -1,11 +1,9 @@
 # Forschungsentwurf: Neurobiologische Systemforschung
 
-Status: research_candidate / internal_review
-Erfasst: 2026-11-17
-Verantwortliche Ebene: kueper.com (wissenschaftlicher Dokumentkörper)
-Kanonisierung: ausstehend; keine DOC:KUE-ID vergeben
-Publikation: nicht freigegeben
-Evidenz: präklinisch (Mausmodelle, experimentelle Zell- und Proteomikanalysen)
+**Stand:** 17.11.2026 · **Status:** Forschungsnotiz / Research Candidate (nicht kanonisch publiziert) · **Tracking:** [kueper.com PR #30](https://github.com/thomaspeterkueper/kueper.com/pull/30)
+
+**Verantwortliche Ebene:** kueper.com (wissenschaftlicher Dokumentkörper) · **Evidenz:** präklinisch (Mausmodelle, experimentelle Zell- und Proteomikanalysen) · **Publikation:** nicht freigegeben
+**Kanonisierung:** ausstehend; keine DOC:KUE-ID vergeben · **Provenienz:** interne Forschungsinitiative, kein External Task; angelegt mit PR #30 (Branch `research/neurobiologische-systemforschung-20261117`).
 
 ## Leitfrage
 Wie interagieren Blut-Hirn-Schranke, periphere Organe, Metabolismus, Immunsystem, Gliazellen und neuronale Netzwerke bei Gehirnalterung, Neurodegeneration und gegebenenfalls Bewusstseinskorrelaten?
