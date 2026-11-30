@@ -11,6 +11,8 @@ affects: [KUE]
 supersedes: []
 ---
 
+Claude-Status: wartet auf Thomas
+
 # KUE-REQ-20261029-001 – KUE-SCI-0059 „Meteoritisches Eisen“: Änderungsvorschlag
 
 ## Anlass
@@ -94,3 +96,7 @@ KUE-SCI-0059 v1.1 in `main` mit den Punkten aus KUE-REQ-20261029-001 und diesem 
 ### Hinweise
 
 Kurze Paraphrasen, keine langen Zitate. Funde aus 2025/2026 nur mit am Paper geprüfter Bibliographie übernehmen; bis dahin als [H] mit Prüfstand `sekundaer` kennzeichnen. Belege im Prüfbericht.
+
+## Rückfrage
+
+Claude-Status: wartet auf Thomas (Ökosystem-Kreislauf, 30.11.2026). Das Dokument hat Status „Kanonisch“; nach ECO-ARC-0037 §4 ändert die Begutachtung es nicht selbst, und vergleichbare Requests (z. B. KUE-REQ-20261104-001) wurden erst nach deiner Freigabe umgesetzt. Frage: KUE-SCI-0059: Die Korrekturen aus „Gewünschte Änderung“ (u. a. IIIAB statt IIAB als häufigste Gruppe, Abkühlraten je nach Gruppe, Mörigen-Nachweis über die Zusammensetzung) so übernehmen? Ganz, teilweise (welche Punkte) oder nicht?
