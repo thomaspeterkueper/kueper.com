@@ -18,6 +18,7 @@ The **kueper.com Archive (KUE)** exclusively documents scientifically grounded c
 - **[T]** Theoretical – Theoretical frameworks
 - **[S]** Speculative – Speculation based on scientific principles
 - **[P]** Plausible – Plausible extrapolation
+- **[M]** Methodological setting – normative rules of method documents (KUE-MTH); not an evidence grade
 
 **Never in the KUE Archive:** [F] Fiction
 

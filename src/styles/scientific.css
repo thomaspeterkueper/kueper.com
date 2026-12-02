@@ -96,6 +96,7 @@
   --marker-T: #2d5a2d;  /* Theoretical – Dunkelgrün */
   --marker-S: #8f5a1a;  /* Speculative – Dunkelorange */
   --marker-P: #6a2d6a;  /* Plausible – Dunkellila */
+  --marker-M: #4a4a4a;  /* Methodische Setzung – Dunkelgrau */
   
   /* Spacing – Tight */
   --space-2xs: 0.125rem;  /* 2px */
@@ -142,6 +143,7 @@
     --marker-T: #5a8f5a;
     --marker-S: #d18f5a;
     --marker-P: #a05aa0;
+    --marker-M: #b0b0b0;
   }
 }
 
@@ -342,6 +344,11 @@ pre code {
 .marker-P { 
   color: var(--marker-P); 
   border-color: var(--marker-P);
+}
+
+.marker-M { 
+  color: var(--marker-M); 
+  border-color: var(--marker-M);
 }
 
 /* ───────────────────────────────────────────────────────────

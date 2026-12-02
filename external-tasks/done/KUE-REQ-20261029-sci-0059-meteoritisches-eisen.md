@@ -1,7 +1,7 @@
 ---
 id: KUE-REQ-20261029-001
 title: KUE-SCI-0059 – Korrekturen und Ergänzungen aus der Begutachtung 2026-10-29
-status: open
+status: done
 source: KUE
 target: KUE
 created: 2026-10-29
@@ -11,7 +11,7 @@ affects: [KUE]
 supersedes: []
 ---
 
-Claude-Status: wartet auf Thomas
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026
 
 # KUE-REQ-20261029-001 – KUE-SCI-0059 „Meteoritisches Eisen“: Änderungsvorschlag
 
@@ -99,4 +99,20 @@ Kurze Paraphrasen, keine langen Zitate. Funde aus 2025/2026 nur mit am Paper gep
 
 ## Rückfrage
 
-Claude-Status: wartet auf Thomas (Ökosystem-Kreislauf, 30.11.2026). Das Dokument hat Status „Kanonisch“; nach ECO-ARC-0037 §4 ändert die Begutachtung es nicht selbst, und vergleichbare Requests (z. B. KUE-REQ-20261104-001) wurden erst nach deiner Freigabe umgesetzt. Frage: KUE-SCI-0059: Die Korrekturen aus „Gewünschte Änderung“ (u. a. IIIAB statt IIAB als häufigste Gruppe, Abkühlraten je nach Gruppe, Mörigen-Nachweis über die Zusammensetzung) so übernehmen? Ganz, teilweise (welche Punkte) oder nicht?
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (Ökosystem-Kreislauf, 30.11.2026). Das Dokument hat Status „Kanonisch“; nach ECO-ARC-0037 §4 ändert die Begutachtung es nicht selbst, und vergleichbare Requests (z. B. KUE-REQ-20261104-001) wurden erst nach deiner Freigabe umgesetzt. Frage: KUE-SCI-0059: Die Korrekturen aus „Gewünschte Änderung“ (u. a. IIIAB statt IIAB als häufigste Gruppe, Abkühlraten je nach Gruppe, Mörigen-Nachweis über die Zusammensetzung) so übernehmen? Ganz, teilweise (welche Punkte) oder nicht?
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas)
+
+## Umgesetzt
+
+Thomas-Entscheidung 02.12.2026: Realkorrekturen in kanonischen KUE-Dokumenten setzt Claude selbst um (claude-laeufe.md, KUE-Grundsatzregeln). Quellen am 2026-12-02 selbst geprüft (Prüfstand je Quelle im Literaturverzeichnis).
+
+- KUE-SCI-0059 v1.1 (`src/content/kue/sci/kue-sci-0059-2026-de.md`): Pkt. 1–14 umgesetzt – IIIAB häufigste Gruppe (Anteile nach Scott, Tab. I), Abkühlraten je Gruppe (IVA 19–3400 K/Myr, Rasmussen et al. 1995), makroskopisches Widmanstätten-Kriterium, Mörigen (Hofmann et al. 2023, Zusammensetzung, 900–800 v. Chr.), Villena [H] (Rovira-Llorens et al. 2023, TP 80(2) e19), Ugarit als einzelne Axt mit Ni/Co (Jambon 2017) samt Umm el-Marra und Shang, Tutanchamun (Matsui et al. 2022), Neufunde Griechenland, Polen, Sanxingdui [H], neuer §1.3 (²⁶Al/⁶⁰Fe, Tang & Dauphas 2012, Cook et al. 2021, Kruijer et al. 2014), Abschnitt III neu ausgerichtet (Tetrataenit nach Einsle et al. 2018 und Bryson et al. 2015, Magnetit nach Buchwald & Clarke 1989, Kamacit-Ms ≈ 1,7 MA/m), Tabelle IV bereinigt (Magnetfeldanomalien-Zeile gestrichen), Herkunftsebene/Prüfstand nach ECO-ARC-0036. Revisionsvermerk neu angelegt.
+- Pkt. 15 (U/Th im Meteoritenmetall, optional): ohne Primärbeleg nicht aufgenommen.
+- KUE-SCI-0174 v0.4 (`src/content/kue/sci/kue-sci-0174-2026-de.md`): Pkt. 16 (Anteil radiogener Erdwärme nach KamLAND/Borexino) und Pkt. 17 (Monazit nach WNA; die WNA-Seite vom 23.10.2026 nennt bis etwa 12 % Thoriumphosphat, im Mittel 6–7 % – Bezugsgröße so übernommen, nicht die im Request genannten „5–12 % Thorium“).
+- Offene Prüfpunkte im Dokument: Sanxingdui-Primärbeleg, Band/Seiten zu Jambon 2017 und Matsui 2022.
+
+Folge in OTA: Nach dem Merge kann `overtime-archive.org` OTA-REQ-20261130-002 Punkt B (ohne B.3) umgesetzt werden; der Request wartet ausdrücklich auf KUE-SCI-0059 v1.1 in `kueper.com/main`.
