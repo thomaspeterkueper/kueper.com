@@ -17,7 +17,10 @@ const kueCollection = defineCollection({
       'BIO', 'SCI', 'TEC', 'LSC', 'PHY', 'PHI', 'ARC', 'HIS', 'GEO',
       'PSY', 'SOC', 'LNG', 'ECO', 'ORG', 'OBS', 'FND', 'OPS', 'MET',
     ]),
-    marker: z.array(z.enum(['R', 'T', 'S', 'P', 'H', 'I'])),
+    // Epistemische Marker. 'M' = methodische Setzung (Thomas-Entscheidung
+    // 02.12.2026): für normative Methodendokumente (KUE-MTH), die keinen
+    // empirischen Befund berichten; ersetzt dort 'R'.
+    marker: z.array(z.enum(['R', 'T', 'S', 'P', 'H', 'I', 'M'])),
     version: z.string(),
     status: z.string(),
     sprache: z.enum(['DE', 'EN']),
