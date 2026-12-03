@@ -25,6 +25,12 @@ npm run build
 
 Vor `dev` und `build` synchronisiert `scripts/sync-legal.mjs` die zentralen Rechtstextquellen aus `thomaspeterkueper/kueper-knowledge-graph`. Ist die KG-Quelle nicht erreichbar oder fehlt eine registrierte Dokument-ID, schlägt der Sync fehl. Es werden keine erfundenen Fallback-Texte erzeugt.
 
+## Wiederkehrende Dokumentbegutachtung
+
+Review-Termine werden **im Frontmatter jedes Dokuments** gepflegt (`review.last`, `review.next`, `review.reason`, `review.abgeschlossen`), nicht als separate ChatGPT-Aufgaben. Verbindliche Regeln: [ECO-ARC-0037](https://github.com/thomaspeterkueper/kueper-ecosystem/blob/main/decisions/ECO-ARC-0037-2026-DE.md). **Zentraler Einstieg für neue Chats und Reviewer:** [Dokument-Review – Betriebsanleitung und Implementierungsstand](https://github.com/thomaspeterkueper/kueper-ecosystem/blob/main/docs/operations/document-review-mechanism.md).
+
+Die zentrale Fälligkeitsverarbeitung ist dokumentiert, aber ihr automatischer End-to-End-Betrieb noch nicht belegt; aus einem gespeicherten `review.next` folgt keine Garantie einer automatischen Prüfung.
+
 ## Kanonische Dokumente
 
 Dokumente liegen unter:
