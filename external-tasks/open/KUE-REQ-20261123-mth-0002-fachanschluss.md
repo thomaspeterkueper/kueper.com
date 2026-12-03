@@ -4,7 +4,7 @@ Status: open
 Datum: 2026-11-23
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-23-KUE-MTH-0002-2026-DE.md`
-Claude-Status: wartet auf Thomas (berührt Thomas' methodisches Rahmenwerk)
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026 (Punkte 1 und 2)
 
 ## Anlass
 
@@ -26,7 +26,7 @@ Entscheidung von Thomas zu Punkt 1 und 2; bei Zustimmung Umsetzung mit Versionss
 ## Ergänzung 2026-11-24 – KUE-MTH-0003 und KUE-MTH-0004
 
 Prüfberichte: `kueper-ecosystem/reviews/2026-11-24-KUE-MTH-0003-2026-DE.md`, `kueper-ecosystem/reviews/2026-11-24-KUE-MTH-0004-2026-DE.md`
-Claude-Status: wartet auf Thomas (berührt Thomas' methodisches Rahmenwerk)
+Claude-Status: Marker entschieden – Thomas-Entscheidung 02.12.2026; Fachanschluss wartet auf Thomas (berührt Thomas' methodisches Rahmenwerk)
 
 3. **Marker:** Auch KUE-MTH-0003 und -0004 führen `marker: [R]`, obwohl sie methodische Prüfungen bzw. Entscheidungen festhalten. Gleiche Frage wie Punkt 1.
 4. **Fachlicher Anschluss zu KUE-MTH-0003/0004 (optional):** Die Kandidaten und ihre Prüfspannungen sind in der Philosophie gut bearbeitet. Ein kurzer Abschnitt „Fachliche Anschlüsse“ könnte darauf verweisen, ohne Bewertungen zu ändern:
@@ -38,7 +38,14 @@ Claude-Status: wartet auf Thomas (berührt Thomas' methodisches Rahmenwerk)
 ## Ergänzung 2026-11-28 – KUE-MTH-0005
 
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-28-KUE-MTH-0005-2026-DE.md`
-Claude-Status: wartet auf Thomas (berührt Thomas' methodisches Rahmenwerk)
+Claude-Status: Marker entschieden – Thomas-Entscheidung 02.12.2026; Fachanschluss wartet auf Thomas (berührt Thomas' methodisches Rahmenwerk)
 
 5. **Marker:** KUE-MTH-0005 führt wie KUE-MTH-0002 bis -0004 `marker: [R]`, schließt aber nur eine methodische Begriffsprüfung (FG-1) ab. Gleiche Frage wie Punkt 1.
 6. **Fachlicher Anschluss zu KUE-MTH-0005 (optional):** Die Entscheidung „Relata als nicht interpretierte Argumentstellen“ entspricht der Stelligkeit (Arität) von Relationszeichen in der Prädikatenlogik; die Behandlung der Identität als Metasprache knüpft an Punkt 4 an. Die in §7 offen gelassene Frage, ob Relation selbst ableitbar ist, und die Entscheidung gegen einen eigenen Relata-Begriff berühren dieselbe Debatte wie Punkt 4 (ontischer Strukturenrealismus; SEP „Relations“, Abschnitt zu Relationen und ihren Relata). Ein Satz unter „Fachliche Anschlüsse“ würde genügen; Bewertungen bleiben unverändert. Quellen nach Fachwissen und SEP, vor Übernahme prüfen.
+
+Teilweise erledigt: 2026-12-02 (Claude, mit Thomas) – Punkte 1, 2, 3 und 5 umgesetzt. Offen: Punkte 4 und 6 (optionale Abschnitte „Fachliche Anschlüsse“ in KUE-MTH-0003/-0004 bzw. -0005: Spencer-Brown, Identität in der Prädikatenlogik, Quine/Leibniz, ontischer Strukturenrealismus, Stelligkeit) – Thomas hat am 02.12.2026 nur den Fachanschluss für KUE-MTH-0002 entschieden.
+
+## Umgesetzt (Teil, 2026-12-02)
+
+- Pkt. 1, 3, 5 (Marker): mit KUE-REQ-20261119-001 erledigt – neuer Marker `M` (methodische Setzung) in Schema und Markerdokumentation, KUE-MTH-0002 bis -0005 auf `marker: [M]` umgestellt.
+- Pkt. 2: KUE-MTH-0002 v0.3, neuer Abschnitt „Fachliche Anschlüsse“ zu K1, K6 und K9: Padoas Methode (Padoa 1900, gedruckt 1901, Bibliothèque du Congrès International de Philosophie III, S. 309–365), Beths Definierbarkeitssatz (Beth 1953, KNAW Proc. A 56 = Indag. Math. 15, S. 330–339), Unabhängigkeitsbeweise durch Modelle (Hilbert 1899, Grundlagen der Geometrie, Kap. II). Bibliographie am 2026-12-02 geprüft; Kriterien unverändert.

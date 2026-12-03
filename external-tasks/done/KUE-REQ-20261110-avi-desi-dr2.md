@@ -1,7 +1,7 @@
 ---
 id: KUE-REQ-20261110-001
 title: KUE-SCI-0001 (AVI) – Folgen des DESI-DR2-Beobachtungsstands für den Arbeitsansatz
-status: open
+status: done
 source: KUE
 target: KUE
 created: 2026-11-10
@@ -13,10 +13,10 @@ supersedes: []
 
 # KUE-REQ-20261110-001 – KUE-SCI-0001 „AVI – Axiomatisches Vakuum-Integral“: Folgen des DESI-DR2-Beobachtungsstands
 
-Status: open
+Status: done
 Quelle: Begutachtung nach ECO-ARC-0037 (Claude)
 Prüfbericht: `kueper-ecosystem/reviews/2026-11-10-KUE-SCI-0001-2026-DE.md`
-Claude-Status: wartet auf Thomas
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026
 
 ## Anlass
 
@@ -41,3 +41,18 @@ Begutachtung nach ECO-ARC-0037 vom 2026-11-10. AVI ist ein eigenes Modell von Th
 ## Erwartetes Ergebnis
 
 Thomas entscheidet zu 1–4; danach Umsetzung mit Versionssprung und Revisionsvermerk.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas)
+
+## Umgesetzt
+
+Thomas-Entscheidung 02.12.2026 (WEC bleibt Axiom; Hinweise und offener Punkt ja; §6.1 nur mit eigener Recherche). KUE-SCI-0001 v1.4.2 (`src/content/kue/sci/kue-sci-0001-2026-de.md`), Theorie unverändert:
+
+1. §13.5: WEC (w_vac ≥ −1) bleibt Axiom; Hinweis, dass AVI nur mit nicht-phantomen Lesarten der DESI-Präferenz verträglich ist (CPL als Kompression, Turyshev 2026).
+2. §13.7, sekundär offen: „Abgleich mit DESI DR2/DR3 direkt über H(z), D_M/r_d und D_H/r_d (nicht über CPL)“ als erster Prüfstein für w_vac(Φ).
+3. §7.2 (Observables): Hinweis, dass mit DESI DR2 BAO-Messungen bei 0,1 < z < 4,2 vorliegen (am Abstract von arXiv:2503.14744 geprüft).
+4. §6.1: eigene Recherche zu de Cruz Pérez, Gómez-Valent & Solà Peracaula (2025, arXiv:2512.20616, DOI 10.1103/xchk-xlk1; RVM/RRVM, Schwellen- und „flipped“-Varianten an DESI DR2 BAO angepasst). ρ_vac bleibt dort algebraische Funktion von H² und Ḣ bzw. stückweise in a, ohne Gedächtnisintegral – die Abgrenzung „markovsch“ trifft weiter zu; ein belegter Satz ergänzt.
+Versionsverlauf um 1.4.2 ergänzt, review-Begründung angepasst.

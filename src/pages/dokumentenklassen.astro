@@ -85,6 +85,7 @@ import Navigation from '../components/Navigation.astro';
     .marker-card.theoretical { border-color: var(--marker-t, #2563eb); }
     .marker-card.speculative { border-color: var(--marker-s, #7c3aed); }
     .marker-card.plausible { border-color: var(--marker-p, #0891b2); }
+    .marker-card.methodical { border-color: var(--marker-m, #4a4a4a); }
     
     .marker-header {
       display: flex;
@@ -106,6 +107,7 @@ import Navigation from '../components/Navigation.astro';
     .marker-badge.theoretical { background: var(--marker-t, #2563eb); }
     .marker-badge.speculative { background: var(--marker-s, #7c3aed); }
     .marker-badge.plausible { background: var(--marker-p, #0891b2); }
+    .marker-badge.methodical { background: var(--marker-m, #4a4a4a); }
     
     .marker-name {
       font-size: 1.2rem;
@@ -237,6 +239,27 @@ import Navigation from '../components/Navigation.astro';
           <div class="marker-example">
             <strong>Beispiel:</strong>
             "Frequenzbasierte Kommunikation über große Distanzen" — plausibel im Rahmen der Physik, aber ohne konkrete Theorie.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Methodische Setzungen</h2>
+      <p>Methodendokumente (Signatur KUE-MTH, Schemakategorie MET) berichten keinen empirischen Befund. Sie legen fest, wie Begriffe, Grundlagen und Theorien aufgebaut und geprüft werden. Dafür gibt es einen eigenen Marker, der kein Evidenzgrad ist.</p>
+
+      <div class="marker-grid">
+        <div class="marker-card methodical">
+          <div class="marker-header">
+            <span class="marker-badge methodical">[M]</span>
+            <h3 class="marker-name">Methodische Setzung</h3>
+          </div>
+          <p class="marker-definition">
+            Normative Regel oder Entscheidung eines Theorieaufbaus. Sie ist begründet und revidierbar, aber weder empirisch belegt noch widerlegt – sie wird an ihrer Zweckmäßigkeit und Konsistenz gemessen, nicht an Daten.
+          </p>
+          <div class="marker-example">
+            <strong>Beispiel:</strong>
+            "Vor jeder Erweiterung der Grundbegriffe ist zunächst eine Konstruktion aus vorhandenen Begriffen zu versuchen" – KUE-MTH-0002, K9.
           </div>
         </div>
       </div>
