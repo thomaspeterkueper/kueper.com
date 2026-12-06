@@ -1,5 +1,5 @@
 # Methusalem – Wechselwirkungen und gesundes Altern
-Stand: 05.12.2026 · Forschungsbaustein v0.3
+Stand: 06.12.2026 · Forschungsbaustein v0.4
 
 ## Leitfrage
 Welche Kombinationen aus körperlichen Reizen, Erholung und biologischer Ausgangslage erhalten Funktion und Selbstständigkeit? Die Annahme eines Zusammenwirkens ist eine Arbeitshypothese; additive und synergistische Effekte müssen getrennt geprüft werden.
@@ -77,3 +77,23 @@ Evidenzgrenzen: Keine randomisierte Intervention; Restkonfundierung, umgekehrte 
 Bedeutung für Methusalem: Ergänzt unser Modell um die Unterscheidung zwischen Erhaltung/Anpassung und Vermeidung starker Schädigungen. Soziale Bedingungen und psychische Gesundheit gesondert erfassen. Lebenslange Vorgeschichte, aktuelle Gewohnheiten und bestehende Erkrankungen trennen. Der Befund stützt die Relevanz mehrerer gemeinsam erfasster Faktoren; kausale Beiträge und Wechselwirkungen bleiben zu prüfen.
 
 Nächster Prüfauftrag: Definitionen aller acht Faktoren, Fehlwerte, Modellierung der Lebenserwartung und Sensitivitätsanalysen vollständig extrahieren; anschließend mit breiter zusammengesetzten Kohorten vergleichen. Prüftiefe bisher: Abstract und zugängliche Verlagsauszüge, kein vollständiger Methodenreview. Im Abstract steht am Ende offenbar „8–9“; die Ergebnistabelle und Abbildung beschreiben acht gegenüber null Faktoren. Diese Unstimmigkeit bei vertiefter Prüfung kontrollieren.
+
+## Ergänzung 06.12.2026: Psychische Ressourcen – Optimismus als offene Forschungsfrage
+Rechercheanlass: https://www.morgenpost.de/ratgeber-wissen/article413826075/studien-liefern-hinweise-auf-entscheidenden-faktor-fuer-ein-langes-leben.html
+Zugriffsstatus: Artikelvolltext am 06.12.2026 nicht abrufbar. Indexierte Vorschauen erwähnen eine geistige Haltung, identifizieren aber keine konkreten Studien. Die folgenden Arbeiten sind eine eigenständige Recherche; ihre Verwendung im Morgenpost-Artikel ist nicht bestätigt.
+
+### Positiver Befund
+Lee et al. (2019): Optimism is associated with exceptional longevity in 2 epidemiologic cohorts of men and women. PNAS. DOI: 10.1073/pnas.1900712116.
+Quelle: https://pubmed.ncbi.nlm.nih.gov/31451635/
+Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC6744861/
+69.744 Frauen und 1.429 Männer; Nachbeobachtung zehn beziehungsweise 30 Jahre. Höherer Ausgangsoptimismus war mit längerer modellierter Lebensspanne und höheren Odds für das Erreichen von mindestens 85 Jahren verbunden. Zusätzliche Berücksichtigung von Gesundheitsverhalten schwächte die Assoziation ab. Beobachtungsbefund, kein Versuch einer Optimismusintervention. Prozentangaben zur modellierten Lebensspanne nicht auf das gesamte Lebensalter multiplizieren; Odds sind keine absoluten Wahrscheinlichkeiten.
+
+### Gegenbefund und Übertragbarkeit
+Okuzono et al. (2022): Optimism and Longevity Among Japanese Older Adults. Journal of Happiness Studies. DOI: 10.1007/s10902-022-00511-8.
+Quelle: https://pubmed.ncbi.nlm.nih.gov/36919080/
+10.472 Menschen ab 65, sieben Jahre Nachbeobachtung, 733 Todesfälle. Kein statistisch gesicherter Zusammenhang zwischen mittels LOT-R erfasstem Optimismus und Lebensspanne; vollständig adjustierte Differenz pro Standardabweichung -1,2 % (95%-KI -3,4 bis 1,1). Der Nullbefund beweist keine generelle Wirkungslosigkeit und widerlegt die US-Daten nicht; kultureller Kontext, Messvergleichbarkeit und Population sind zu prüfen.
+
+### Konsequenz für Methusalem
+Optimismus als möglichen psychosozialen Einfluss aufnehmen, getrennt von Depression, sozialer Verbundenheit, Selbstwirksamkeit und materiellen Handlungsmöglichkeiten. Mögliche Vermittlung durch Verhalten oder Stressregulation bleibt eine Hypothese. Keine Aussage, dass positive Gedanken allein das Leben verlängern oder Kranke für ihren Verlauf verantwortlich sind.
+Prüfauftrag: populationsübergreifende Vergleichbarkeit, zeitliche Veränderungen und Interventionsstudien untersuchen. Für eine Intervention zuerst Wohlbefinden, Alltagsfunktion und Verhalten bewerten; eine Verbesserung des Optimismuswerts belegt keine Lebensverlängerung.
+Prüftiefe: abrufbare Abstracts und indexierte Primärtextauszüge; kein vollständiger Methodenreview. Zuordnung zum Anlassartikel weiter offen.
