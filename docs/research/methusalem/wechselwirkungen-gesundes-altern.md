@@ -1,5 +1,5 @@
 # Methusalem – Wechselwirkungen und gesundes Altern
-Stand: 06.12.2026 · Forschungsbaustein v0.4
+Stand: 06.12.2026 · Forschungsbaustein v0.5
 
 ## Leitfrage
 Welche Kombinationen aus körperlichen Reizen, Erholung und biologischer Ausgangslage erhalten Funktion und Selbstständigkeit? Die Annahme eines Zusammenwirkens ist eine Arbeitshypothese; additive und synergistische Effekte müssen getrennt geprüft werden.
@@ -97,3 +97,23 @@ Quelle: https://pubmed.ncbi.nlm.nih.gov/36919080/
 Optimismus als möglichen psychosozialen Einfluss aufnehmen, getrennt von Depression, sozialer Verbundenheit, Selbstwirksamkeit und materiellen Handlungsmöglichkeiten. Mögliche Vermittlung durch Verhalten oder Stressregulation bleibt eine Hypothese. Keine Aussage, dass positive Gedanken allein das Leben verlängern oder Kranke für ihren Verlauf verantwortlich sind.
 Prüfauftrag: populationsübergreifende Vergleichbarkeit, zeitliche Veränderungen und Interventionsstudien untersuchen. Für eine Intervention zuerst Wohlbefinden, Alltagsfunktion und Verhalten bewerten; eine Verbesserung des Optimismuswerts belegt keine Lebensverlängerung.
 Prüftiefe: abrufbare Abstracts und indexierte Primärtextauszüge; kein vollständiger Methodenreview. Zuordnung zum Anlassartikel weiter offen.
+
+## Ergänzung 06.12.2026: Räume als Umweltbedingungen für Erholung
+Anlass: https://www.stern.de/geo/psychologie--raeume-koennen-uns-befluegeln---und-sogar-heilen-35097840.html
+Volltext nicht abrufbar; die nachstehenden Primärarbeiten wurden unabhängig recherchiert. Ihre Nennung im GEO-Artikel ist nicht bestätigt.
+
+### Naturblick: Hinweis auf postoperative Erholung
+Ulrich RS (1984), View through a window may influence recovery from surgery. Science. DOI 10.1126/science.6143402.
+Quelle: https://pubmed.ncbi.nlm.nih.gov/6143402/
+Retrospektiver Vergleich von 23 gematchten Patientenpaaren nach Gallenblasenoperation: Naturblick war gegenüber Blick auf eine Backsteinwand mit kürzerem Aufenthalt und geringerem Einsatz starker Schmerzmittel verbunden. Kleine historische Beobachtungsstudie; keine randomisierte Zuweisung und kein allgemeiner Beweis, dass Naturbilder oder schöne Räume Krankheiten heilen. Kein Lebensdauerendpunkt. Prüftiefe: Abstract und zugängliche Originaltextauszüge.
+
+### Beleuchtung: gezielte Intervention in einer besonderen Population
+Riemersma-van der Lek et al. (2008), Effect of bright light and melatonin on cognitive and noncognitive function in elderly residents of group care facilities: a randomized controlled trial. JAMA. DOI 10.1001/jama.299.22.2642.
+Quelle: https://pubmed.ncbi.nlm.nih.gov/18544724/
+2×2-faktorielle Studie mit 189 Bewohnern von zwölf Einrichtungen, mittleres Alter 85,8; 87 % mit Demenz. Beleuchtung nach Einrichtung randomisiert, Melatonin/Placebo nach Person. Ganztägig etwa 1000 gegenüber 300 Lux, mittlere Dauer 15 Monate. Licht zeigte moderate Vorteile bei einigen kognitiven, depressiven und funktionellen Endpunkten. Keine nachgewiesene Heilung von Demenz und kein Nachweis längerer Lebensdauer. Die Melatoninarme hatten teils ungünstige Affekt- und Rückzugseffekte; Kombinationsbefunde nicht als pauschale Einnahmeempfehlung verwenden. Prüftiefe: Abstract; aktuelle Replikationen und Übersichten noch zu prüfen.
+
+### Arbeitshypothese und nächste Schritte
+Unser Modell um Umweltbedingungen erweitern: Ein Raum kann Belastungen und Handlungsmöglichkeiten verändern. Als getrennte Prüffelder erfassen: Licht nach Tageszeit, Geräusche, Naturkontakt, Bewegungszugang, Orientierung, Rückzug und soziale Begegnung. Für die letzten fünf Felder liegt hier noch keine systematische Evidenzprüfung vor.
+Hypothetische Vermittlungskette: räumliche Bedingungen → Schlaf, Stress und tatsächliches Verhalten → Erholung und Alltagsfunktion. Einzelne Verbindungen müssen separat belegt werden; aus einer angenehmen Atmosphäre folgt keine bestimmte Zahl zusätzlicher Lebensjahre.
+Für Methusalem Aufenthaltsort, Expositionsdauer, Wahlmöglichkeiten und persönliche sensorische Bedürfnisse erfassen. Wiederholte Messungen von Schlaf, wahrgenommenem Stress und Funktion vorsehen; soziale und medizinische Begleitänderungen berücksichtigen.
+Anschlussidee für NOXIA: Räume könnten unterschiedliche Anreize für Rückzug, Bewegung und Begegnung bieten. Das wäre ein zu testendes Simulationsmodell, keine Validierung menschlicher Heilungsmechanismen. Noch kein Implementierungsauftrag versandt und kein Spielcode geändert.
