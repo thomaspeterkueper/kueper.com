@@ -1,5 +1,5 @@
 # Methusalem – Wechselwirkungen und gesundes Altern
-Stand: 06.12.2026 · Forschungsbaustein v0.5
+Stand: 07.12.2026 · Forschungsbaustein v0.6
 
 ## Leitfrage
 Welche Kombinationen aus körperlichen Reizen, Erholung und biologischer Ausgangslage erhalten Funktion und Selbstständigkeit? Die Annahme eines Zusammenwirkens ist eine Arbeitshypothese; additive und synergistische Effekte müssen getrennt geprüft werden.
@@ -117,3 +117,13 @@ Unser Modell um Umweltbedingungen erweitern: Ein Raum kann Belastungen und Handl
 Hypothetische Vermittlungskette: räumliche Bedingungen → Schlaf, Stress und tatsächliches Verhalten → Erholung und Alltagsfunktion. Einzelne Verbindungen müssen separat belegt werden; aus einer angenehmen Atmosphäre folgt keine bestimmte Zahl zusätzlicher Lebensjahre.
 Für Methusalem Aufenthaltsort, Expositionsdauer, Wahlmöglichkeiten und persönliche sensorische Bedürfnisse erfassen. Wiederholte Messungen von Schlaf, wahrgenommenem Stress und Funktion vorsehen; soziale und medizinische Begleitänderungen berücksichtigen.
 Anschlussidee für NOXIA: Räume könnten unterschiedliche Anreize für Rückzug, Bewegung und Begegnung bieten. Das wäre ein zu testendes Simulationsmodell, keine Validierung menschlicher Heilungsmechanismen. Noch kein Implementierungsauftrag versandt und kein Spielcode geändert.
+
+## Ergänzung 07.12.2026: SWR-Gespräch zu Licht
+Julia Nestlen mit Julian Klabes, TU Darmstadt: Wie uns Licht beeinflusst – Gesundheit, Wohlbefinden, Produktivität.
+https://www.swr.de/swrkultur/wissen/wie-uns-licht-beeinflusst-gesundheit-wohlbefinden-produktivitaet-das-wissen-2025-11-30-102.html
+Redaktionsstand 29.11.2025; Ausstrahlung 30.11.2025, also keine neue Studie von 2026. Geprüft wurde die SWR-Begleitseite; kein Manuskript verfügbar, Audio nicht ausgewertet.
+Der Begleittext verbindet Beleuchtung mit Wahrnehmung, Konzentration, Sicherheit und Wohlbefinden. Er beschreibt die Erweiterung lichttechnischer Ziele von Sicherheit und Produktivität hin zu Gesundheit und Wohlbefinden. Keine konkreten Studienkennwerte oder Therapieparameter auf dieser Seite.
+
+Eigene Forschungsableitung: „gute Beleuchtung“ nach Ziel und Tageszeit unterscheiden, statt einen einzigen Helligkeitswert zu optimieren. Im Evidenzregister zusätzlich Zeitpunkt, Dauer, Spektrum, Beleuchtungsstärke am Auge, Blendung, Sehaufgabe und individuelle Voraussetzungen erfassen. Diese Variablen sind Prüfparameter; aus dem Begleittext folgt keine konkrete Dosierung.
+Anschluss an den bestehenden Abschnitt über Räume und die JAMA-Studie von 2008. Für Schlaf, Stimmung und Alltagsfunktion jeweils gesonderte aktuelle Evidenz recherchieren. Aus Produktivitäts- oder Wohlfühleffekten keine Lebensverlängerung ableiten.
+NOXIA-Anschlussidee: tatsächliche Lichtexposition eines NPC von der rein grafischen Darstellung trennen; Tagesrhythmus und Räume als mögliche Einflussgrößen untersuchen. Modellidee, noch nicht implementiert.
