@@ -1,5 +1,5 @@
 # Kältereize und nächste Forschungsprioritäten
-Stand: 08.12.2026 · Forschungsnotiz v0.2
+Stand: 08.12.2026 · Forschungsnotiz v0.3
 
 ## Anlass und Anbieterzuordnung
 Thomas berichtet über ein Bad-Homburger Geschäft, das längeres Leben durch Kälte andeutet. Vermutlich doctorfrost, Louisenstraße 64A; Identität nicht durch Thomas bestätigt.
@@ -39,14 +39,16 @@ Prüfdatum: 08.12.2026. Keine Übertragung von Kaltwasserbefunden auf Kammern.
 
 | Quelle | Population und Vergleich | Ergebnis | Wesentliche Grenze |
 |---|---|---|---|
-| Arc-Chagnaud et al. (2024), DOI 10.1016/j.cryobiol.2024.104948, PMID 39098451 | 20 gesunde junge Erwachsene, randomisiertes Protokoll mit fünf Tagen Kälte versus ohne Kälte | Hinweise auf subjektive Schlafverbesserung und im Mittel 7,3 Minuten mehr Tiefschlaf; andere Schlafparameter und nächtliche HRV unverändert | Sehr klein, fünf Nächte pro Bedingung, kein Beleg bei älteren oder schlafkranken Menschen |
-| Studie PMID 39533752, The effectiveness of cryostimulation exposure on sleep and recovery in male athletes: Timing considerations | 22 junge männliche Athleten, randomisierte Reihenfolge von drei Bedingungen: keine Kälte, nach Training oder vor Schlafbeginn | Keine Verbesserung subjektiver oder objektiver Schlafparameter; Änderungen parasympathischer Aktivität und Körpertemperatur | Einzelne Nächte nach Lauftraining; physiologische Änderung nicht mit besserem Schlaf gleichsetzen |
-| Verme et al. (2024), DOI 10.3390/jpm14080836, PMID 39202027 | Follow-up bei Fibromyalgie und Adipositas, 23 Personen mit Reha plus Kälte versus 23 mit Reha allein | Telefonisch nach zwölf Monaten berichtete zusätzliche Vorteile bei Schmerz, Wohlbefinden und Schlaf für etwa drei bis vier Monate | Erinnerungsbasierte Nachbefragung, Begleitbehandlung, kein Nachweis dauerhaft günstiger Wirkung oder Mortalitätswirkung |
+| Arc-Chagnaud et al. (2024), DOI 10.1016/j.cryobiol.2024.104948, PMID 39098451 | 20 gesunde junge Erwachsene, randomisiertes Protokoll mit fünf Tagen Kälte versus ohne Kälte | Hinweise auf subjektive Schlafverbesserung und im Mittel 7,3 Minuten mehr Tiefschlaf (± 16,8 Minuten, also sehr große Streuung); andere Schlafparameter und nächtliche HRV unverändert | Sehr klein, fünf Nächte pro Bedingung, kein Beleg bei älteren oder schlafkranken Menschen |
+| Arc-Chagnaud et al. (2024), DOI 10.1002/ejsc.12200, PMID 39533752, The effectiveness of cryostimulation exposure on sleep and recovery in male athletes: Timing considerations | 22 junge männliche Athleten, randomisierte Reihenfolge von drei Bedingungen: keine Kälte, nach Training oder vor Schlafbeginn | Keine Verbesserung subjektiver oder objektiver Schlafparameter; Änderungen parasympathischer Aktivität und Körpertemperatur | Einzelne Nächte nach Lauftraining; physiologische Änderung nicht mit besserem Schlaf gleichsetzen |
+| Arc-Chagnaud et al. (2025), DOI 10.1113/EP092293 | 23 Leistungsschwimmerinnen und -schwimmer, randomisiertes Crossover, je fünf Abende mit Teilkörperkälte (3 Minuten, -110 °C) oder ohne | Erste Tiefschlafphase länger (g = 0,34); subjektive Schlafqualität, Schlafdauer, Einschlafzeit, Effizienz und HRV unverändert | Junge Leistungssportler in intensiver Trainingsphase; Teilkörper- statt Ganzkörperkälte |
+| Verme et al. (2024), DOI 10.3390/jpm14080836, PMID 39202027 | Follow-up bei Fibromyalgie und Adipositas, 23 Personen mit Reha plus Kälte versus 23 mit Reha allein | Telefonisch nach zwölf Monaten berichtete zusätzliche Vorteile bei Schmerz, Wohlbefinden und Schlaf für etwa drei bis vier Monate | **Nicht randomisiert** (fortlaufende Zuteilung, offene Studie); erinnerungsbasierte Nachbefragung, Begleitbehandlung, kein Nachweis dauerhaft günstiger Wirkung oder Mortalitätswirkung |
 
 Quellen:
 - https://pubmed.ncbi.nlm.nih.gov/39098451/
 - https://pubmed.ncbi.nlm.nih.gov/39533752/
-- https://pubmed.ncbi.nlm.nih.gov/39202027/
+- https://pubmed.ncbi.nlm.nih.gov/39202027/ (Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC11355555/)
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12576016/
 
 ### Deutsche kontrollierte Studie: abgeschlossen ist nicht gleich positiv
 https://drks.de/search/en/trial/DRKS00035251/details
@@ -62,3 +64,6 @@ Prüftiefe: indexierte Original-Abstracts und vollständiger Registereintrag; di
 3. Zusatzeffekt gegenüber aktiver Vergleichsgruppe, Dauer und relevante Alltagsfunktion priorisieren.
 4. Eine standardisierte Bewertungskarte verwenden: konkrete Behauptung → Intervention → passende Population → Kontrollgruppe → klinischer Endpunkt → Dauer → Schäden/Ausfälle → Unsicherheit.
 Die zuvor gesetzten Prioritäten Kraft/Versorgung, Schlaf/Licht und soziale Teilhabe bleiben bestehen. Kälte wird als begrenzter symptomorientierter Forschungszweig geführt.
+
+## Revisionsvermerk
+08.12.2026 (v0.3, Recherche-Prüfung Claude): Bei Verme et al. ergänzt, dass die Zuteilung laut Methodenteil nicht randomisiert war. Eine frühere Arbeit zu Kälte bei Fibromyalgie und Adipositas heißt im Titel „Randomized Controlled Clinical Trial“ (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9332222/); ob es dieselbe Kohorte ist, ist offen. Streuung beim Tiefschlaf, Autorenangabe zu PMID 39533752 und die Schwimmerstudie von 2025 ergänzt. Nicht selbst geprüft, weil nicht abrufbar: Ergebnisse zu PMID 39533752, Aisenpreis et al., Roberts et al. und der Registereintrag DRKS00035251.
