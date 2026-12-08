@@ -1,5 +1,5 @@
 # Kältereize und nächste Forschungsprioritäten
-Stand: 08.12.2026 · Forschungsnotiz v0.1
+Stand: 08.12.2026 · Forschungsnotiz v0.2
 
 ## Anlass und Anbieterzuordnung
 Thomas berichtet über ein Bad-Homburger Geschäft, das längeres Leben durch Kälte andeutet. Vermutlich doctorfrost, Louisenstraße 64A; Identität nicht durch Thomas bestätigt.
@@ -33,3 +33,32 @@ Diese Reihenfolge ist eine Forschungsentscheidung, keine quantitative Rangfolge 
 Nächster konkreter Schritt bei Kälte: Studien ausschließlich zu trockener Ganzkörperkälte extrahieren, Kontrollgruppen und klinische Endpunkte prüfen. Kombination mit Krafttraining als gesonderte Interaktionsfrage führen. Keine Menschenversuche oder Behandlungen begonnen.
 Prüftiefe: Anbieter-Webseite, Reviewtext und Original-Abstracts, kein vollständiger systematischer Review.
 Bezüge: [Agenda](wechselwirkungen-gesundes-altern.md), [Ernährung](ernaehrung-genuss-fettqualitaet-2026-12-07.md), [Singen](singen-ausdruck-verbundenheit.md).
+
+## Vertiefung: trockene Ganzkörperkälte – kontrollierte Studien
+Prüfdatum: 08.12.2026. Keine Übertragung von Kaltwasserbefunden auf Kammern.
+
+| Quelle | Population und Vergleich | Ergebnis | Wesentliche Grenze |
+|---|---|---|---|
+| Arc-Chagnaud et al. (2024), DOI 10.1016/j.cryobiol.2024.104948, PMID 39098451 | 20 gesunde junge Erwachsene, randomisiertes Protokoll mit fünf Tagen Kälte versus ohne Kälte | Hinweise auf subjektive Schlafverbesserung und im Mittel 7,3 Minuten mehr Tiefschlaf; andere Schlafparameter und nächtliche HRV unverändert | Sehr klein, fünf Nächte pro Bedingung, kein Beleg bei älteren oder schlafkranken Menschen |
+| Studie PMID 39533752, The effectiveness of cryostimulation exposure on sleep and recovery in male athletes: Timing considerations | 22 junge männliche Athleten, randomisierte Reihenfolge von drei Bedingungen: keine Kälte, nach Training oder vor Schlafbeginn | Keine Verbesserung subjektiver oder objektiver Schlafparameter; Änderungen parasympathischer Aktivität und Körpertemperatur | Einzelne Nächte nach Lauftraining; physiologische Änderung nicht mit besserem Schlaf gleichsetzen |
+| Verme et al. (2024), DOI 10.3390/jpm14080836, PMID 39202027 | Follow-up bei Fibromyalgie und Adipositas, 23 Personen mit Reha plus Kälte versus 23 mit Reha allein | Telefonisch nach zwölf Monaten berichtete zusätzliche Vorteile bei Schmerz, Wohlbefinden und Schlaf für etwa drei bis vier Monate | Erinnerungsbasierte Nachbefragung, Begleitbehandlung, kein Nachweis dauerhaft günstiger Wirkung oder Mortalitätswirkung |
+
+Quellen:
+- https://pubmed.ncbi.nlm.nih.gov/39098451/
+- https://pubmed.ncbi.nlm.nih.gov/39533752/
+- https://pubmed.ncbi.nlm.nih.gov/39202027/
+
+### Deutsche kontrollierte Studie: abgeschlossen ist nicht gleich positiv
+https://drks.de/search/en/trial/DRKS00035251/details
+DRKS00035251, Klinik für Manuelle Therapie Hamm. Randomisiert: Wassergymnastik plus Kälte versus Wassergymnastik allein, zehn Wochen. Zielstichprobe 60, tatsächliche Stichprobe 52, Studienabschluss 15.02.2026. Primärer Endpunkt Fibromyalgia Impact Questionnaire; sekundär unter anderem Gehstrecke, Griffkraft und Aufstehtest. Im am 08.12.2026 gelesenen Register keine Ergebnisse oder Publikation hinterlegt. Status daher: abgeschlossen, Ergebnis offen. Einschluss-/Ausschlussregeln des Versuchs sind keine allgemeine Gebrauchsanweisung.
+
+### Vorläufige Schlussfolgerung
+Die untersuchten Kammerstudien liefern einzelne Hinweise für Symptome oder Physiologie; Ergebnisse sind nicht einheitlich. Weder kurzfristige Tiefschlafänderungen noch HRV-Änderungen belegen gesundes Altern oder längeres Leben. Geriatrische Populationen sind in den hier geprüften Schlafversuchen nicht vertreten.
+Prüftiefe: indexierte Original-Abstracts und vollständiger Registereintrag; direkte PubMed-/PMC-Öffnungen teils durch Zugriffssperren blockiert. Keine umfassende Aktualisierung aller Studien oder formale Evidenzgraduierung.
+
+### Weiterer konkreter Arbeitsauftrag
+1. Publikation zu DRKS00035251 suchen und mit vorab registrierten Endpunkten abgleichen; kein positives Ergebnis vorwegnehmen.
+2. In Kammerstudien Temperatur, Luftbewegung, Dauer, Exposition des Kopfes und Zeitpunkt sowie Alter und Erkrankung extrahieren. Bis zur Extraktion kein Dosierungsvergleich mit kommerziellen -85-°C-Angeboten.
+3. Zusatzeffekt gegenüber aktiver Vergleichsgruppe, Dauer und relevante Alltagsfunktion priorisieren.
+4. Eine standardisierte Bewertungskarte verwenden: konkrete Behauptung → Intervention → passende Population → Kontrollgruppe → klinischer Endpunkt → Dauer → Schäden/Ausfälle → Unsicherheit.
+Die zuvor gesetzten Prioritäten Kraft/Versorgung, Schlaf/Licht und soziale Teilhabe bleiben bestehen. Kälte wird als begrenzter symptomorientierter Forschungszweig geführt.
