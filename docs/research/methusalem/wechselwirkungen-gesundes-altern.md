@@ -1,5 +1,5 @@
 # Methusalem – Wechselwirkungen und gesundes Altern
-Stand: 07.12.2026 · Forschungsbaustein v0.6
+Stand: 08.12.2026 · Forschungsbaustein v0.7
 
 ## Leitfrage
 Welche Kombinationen aus körperlichen Reizen, Erholung und biologischer Ausgangslage erhalten Funktion und Selbstständigkeit? Die Annahme eines Zusammenwirkens ist eine Arbeitshypothese; additive und synergistische Effekte müssen getrennt geprüft werden.
@@ -127,3 +127,8 @@ Der Begleittext verbindet Beleuchtung mit Wahrnehmung, Konzentration, Sicherheit
 Eigene Forschungsableitung: „gute Beleuchtung“ nach Ziel und Tageszeit unterscheiden, statt einen einzigen Helligkeitswert zu optimieren. Im Evidenzregister zusätzlich Zeitpunkt, Dauer, Spektrum, Beleuchtungsstärke am Auge, Blendung, Sehaufgabe und individuelle Voraussetzungen erfassen. Diese Variablen sind Prüfparameter; aus dem Begleittext folgt keine konkrete Dosierung.
 Anschluss an den bestehenden Abschnitt über Räume und die JAMA-Studie von 2008. Für Schlaf, Stimmung und Alltagsfunktion jeweils gesonderte aktuelle Evidenz recherchieren. Aus Produktivitäts- oder Wohlfühleffekten keine Lebensverlängerung ableiten.
 NOXIA-Anschlussidee: tatsächliche Lichtexposition eines NPC von der rein grafischen Darstellung trennen; Tagesrhythmus und Räume als mögliche Einflussgrößen untersuchen. Modellidee, noch nicht implementiert.
+
+## Integration 08.12.2026: Singen, Ausdruck und Verbundenheit
+Der frühere OTA-Forschungsanstoß von Thomas Küper (OTA-SCI-0008-2096-DE, Bellmanns Singen-Hypothese) ist als eigener [Methusalem-Baustein](singen-ausdruck-verbundenheit.md) eingebunden.
+Realwissenschaftlicher Schwerpunkt: Einsamkeit, Lebensinteresse, Atmung und Herzfrequenzvariabilität; kulturelle Hemmungen und sichere Räume als Prüffragen. Die Community-of-Voices-Studie liefert einen randomisierten Anker für psychosoziale Endpunkte, Vickhoff et al. einen kleinen physiologischen Anker.
+Keine Übernahme der spekulativen Lebensjahresgewinne, Geschlechteranteile oder 12-Hz-Heilwirkung als Realbefunde. Als nächster Abnahmeschritt ist ein Vergleich mit aktiver sozialer Kontrollgruppe vorgesehen. Forschungsdesign dokumentiert, keine Studie begonnen und kein NOXIA-Spielcode geändert.
