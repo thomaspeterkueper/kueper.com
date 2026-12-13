@@ -1,5 +1,5 @@
 # Methusalem – Gefäßgesundheit: Blutdruck und Lebensalter
-Stand: 13.12.2026 · v0.1 · erster Teil des Gefäßblocks
+Stand: 13.12.2026 · v0.2 · erster Teil des Gefäßblocks
 
 ## Frage
 Welche klinischen Vorteile und Belastungen hat Blutdrucksenkung bei älteren Erwachsenen, und für wen gelten die Ergebnisse? Keine persönliche Zielwert- oder Medikamentenempfehlung.
@@ -31,3 +31,29 @@ Lebensalter allein entscheidet nicht über Nutzen: Ausgangsrisiko, Funktion, Ver
 ## Dokumentation
 [Studienindex](studienindex.md) – [Zwischenbilanz](zwischenbilanz-und-luecken-2026-12-13.md)
 Keine individuelle Diagnostik oder Humanintervention begonnen. Kein automatischer Folgelauf eingerichtet.
+
+## Vertiefung: HYVET und SPRINT beantworten verschiedene Fragen
+Beckett et al. (2008): Treatment of hypertension in patients 80 years of age or older. NEJM. DOI 10.1056/NEJMoa0801369.
+https://pubmed.ncbi.nlm.nih.gov/18378519/
+https://www.nejm.org/doi/full/10.1056/NEJMoa0801369
+HYVET randomisierte 3845 Menschen ab 80 mit systolisch mindestens 160 mmHg, mittleres Alter 83,6. Indapamid retard 1,5 mg, gegebenenfalls Perindopril 2–4 mg, gegen entsprechende Placebos; Ziel 150/80 mmHg. Median 1,8 Jahre. Nach zwei Jahren betrug die Blutdruckdifferenz 15,0/6,1 mmHg.
+Primärer Endpunkt tödlicher/nichttödlicher Schlaganfall: relative Reduktion 30 %, 95%-KI −1 bis 51 %, p=0,06; damit nicht konventionell statistisch gesichert. Gesamtsterblichkeit als sekundärer Endpunkt um 21 % geringer (95%-KI 4–35 %, p=0,02); Herzinsuffizienz um 64 % geringer (42–78 %). Schwere unerwünschte Ereignisse 358 gegenüber 448. Das ist ein Befund zur Behandlung ausgeprägter Hypertonie, kein Beweis, dass 150/80 der optimale Wert für alle ab 80 ist.
+Prüftiefe: indexierter Originalabstract, direkte Volltextöffnung blockiert. Absolute Ereignisraten, Ausschlüsse, vorzeitiger Studienabbruch und Supplement bleiben vollständig zu extrahieren. Keine Evidenz für Pflegeheimbewohner/Demenz aus dieser Kurzextraktion behaupten.
+
+| Frage | HYVET | SPRINT-Senior |
+|---|---|---|
+| Vergleich | Medikamentöse Senkung gegen Placebo bei hohem Ausgangswert | Zwei unterschiedlich intensive Zielstrategien |
+| Alter | Ab 80, Mittel 83,6 | Ab 75, Mittel 79,9 |
+| Ziel / tatsächlich gemessen | Ziel 150/80; Differenz zwischen Armen nach zwei Jahren 15,0/6,1 | Ziele unter 120/140; mittlere systolische Werte im Verlauf 123,4/134,8 |
+| Aussage | Auch im hohen Alter kann Behandlung nützen | Auch ausgewählte ältere Erwachsene können von intensiverer Behandlung profitieren |
+| Nicht ableitbar | Universelles Optimum 150/80 | Universelles Optimum unter 120 für alle Hochbetagten |
+
+## SPRINT: Messverfahren und Umsetzung
+Der Originalbericht nennt tatsächlich erreichte mittlere systolische Werte von 123,4 gegenüber 134,8 mmHg. Intervention abgebrochen, Nachbeobachtung fortgesetzt: 6,2 gegenüber 6,4 %. Das ist keine identische Kennzahl wie vollständiger Verlust der Nachbeobachtung.
+Originalbericht: https://jamanetwork.com/journals/jama/fullarticle/2524266
+Studienhandbuch: https://biolincc.nhlbi.nih.gov/media/studies/sprint/SPRINT_Manual_of_Procedures.pdf
+Das Handbuch beschreibt fünf Minuten Ruhe und drei Messungen mit Mittelwertbildung; ergänzend Messung im Stehen mit Symptomabfrage. Ein einzelner beiläufiger Praxiswert ist damit nicht direkt gleichzusetzen. Keine konstante Umrechnungszahl zwischen Messmethoden annehmen. Anwesenheit von Personal und Details einzelner Zentren noch gesondert prüfen, statt pauschal alle Messungen als unbeaufsichtigt auszugeben.
+Prüftiefe: indexierte Originalbericht-/Handbuchpassagen. Ausschlüsse und Gebrechlichkeitsinteraktionen aus Primärvolltext noch offen; sekundäre Zusammenfassungen werden nicht als abgeschlossene Primärprüfung verbucht.
+
+## Aktualisierter Stand
+Vergleich der Grunddesigns und Hauptbefunde abgeschlossen; vollständiger Methodenreview und Leitlinienabgleich weiterhin offen. Im nächsten Schritt absolute Ereignisraten und Übertragungsgrenzen vervollständigen, anschließend Lipide beginnen. Neue Studieneinträge S007/S008 im Index; kein individueller Therapieplan.
