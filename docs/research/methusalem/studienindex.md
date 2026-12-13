@@ -1,5 +1,5 @@
 # Methusalem – Studienindex
-Stand: 13.12.2026 · v0.1
+Stand: 13.12.2026 · v0.2
 
 ## Zweck und Erfassungsregeln
 Erster konsolidierter Bestand aus vorhandenen Forschungsnotizen, kein vollständiger Studienkatalog und keine neue Primärquellenverifikation. Eintrag = Publikation; bei gemischten Human-/Tierarbeiten Analysen gesondert kennzeichnen. Reanalysen und Vorversionen nicht als unabhängige Replikationen zählen. Nicht extrahierte Angaben sind offen, nicht null. Keine gemeinsame numerische Evidenznote.
@@ -33,3 +33,12 @@ Primärer Endpunkt und Vorregistrierung; tatsächliche Dosis und Teilnahme; Zeit
 5. Experimentelle Mechanismen S002 und Biomarker S003 im Bestand halten, aber nicht vor klinischen Kernfragen priorisieren.
 
 [Zwischenbilanz und Prioritäten](zwischenbilanz-und-luecken-2026-12-13.md)
+
+## Gefäßgesundheit – ergänzte Studien
+| ID | Studie / Design | Population, Vergleich, Dauer | Kernbefund | Prüfstatus |
+|---|---|---|---|---|
+| METH-S007 | Williamson 2016, SPRINT-Senior; DOI 10.1001/jama.2016.7050; vorab definierte Altersauswertung einer RCT | 2636 ab 75; Ziele systolisch unter 120 vs. 140; median 3,14 Jahre | Klinischer Kombinationsendpunkt HR 0,66 (0,51–0,85), Mortalität HR 0,67 (0,49–0,91). Nicht auf alle geriatrischen Gruppen übertragbar | Abstract und Originaltext-/Handbuchauszüge; Ausschlüsse, absolute Raten und Supplement offen |
+| METH-S008 | Beckett 2008, HYVET; DOI 10.1056/NEJMoa0801369; placebo-kontrollierter RCT | 3845 ab 80, systolisch mindestens 160; Indapamid ggf. Perindopril, Ziel 150/80; median 1,8 Jahre | Primärer Schlaganfallendpunkt Reduktion 30 %, p=0,06; sekundäre Gesamtsterblichkeit Reduktion 21 %, p=0,02. Keine universelle Zielwertstudie | Originalabstract; absolute Raten, Ausschlüsse, Abbruch und Supplement offen |
+
+[Details und Quellen zum Blutdruckvergleich](gefaessgesundheit-blutdruck-2026-12-13.md).
+SPRINT-Senior, SPRINT-Abschlussbericht und SPRINT-MIND gehören zur gleichen Studienfamilie; nicht als unabhängige Replikationen zählen. HYVET ist eine eigenständige Studie mit anderer Fragestellung. Die ersten sechs Anker oben sind eine Startauswahl, keine Vollständigkeitsbehauptung.
