@@ -11,11 +11,11 @@ keywords: ["Quanteninformation", "emergente Raumzeit", "Quantengravitation", "Ho
 kurator: "Thomas Peter Küper"
 language: DE
 sprache: DE
-version: "0.2"
+version: "0.3"
 documentType: published_foundation_document
 review:
-  last: "2026-11-21"
-  next: "2027-05-21"
+  last: "2026-12-31"
+  next: "2027-03-31"
   reason: "Schnell bewegtes Feld mit vielen 2026er Preprints; zwei Fundstellen sind noch ungeprüft und Peer-Review-Fassungen der Preprints stehen aus – 6 Monate."
   abgeschlossen: false
 kg:
@@ -27,7 +27,7 @@ kg:
 
 # Quanteninformation und emergente Raumzeit
 
-**Wissenschaftliches Grundlagenpapier · Arbeitsfassung 0.2 · 19. Oktober 2026, begutachtet 21. November 2026**
+**Wissenschaftliches Grundlagenpapier · Arbeitsfassung 0.3 · Erstfassung 19. Oktober 2026 · letzte Überarbeitung 31. Dezember 2026 · Review offen**
 
 ## Was ist gesichert, was ist bedingt?
 
@@ -76,3 +76,18 @@ Die Originalarbeiten und ihre Evidenzgrenzen werden im **OverTime Archive** einz
 ## Revisionsvermerk
 
 *2026-11-21 (v0.2, Begutachtung nach ECO-ARC-0037): Kanai 2026 (arXiv:2610.05946) nach dem Abstract präzisiert (DGP-Brane-Gravitation, statisch/stationär); Gohar 2026 (arXiv:2610.19106) um tachyonischen Spin-2-Ghost und GR-Grenzfall q = 0 ergänzt; für Chakraborty et al. den inhaltlich naheliegenden Preprint arXiv:2604.07463 genannt (Zuordnung ungeprüft); JHEP-Fundstelle und Bettaque et al. (arXiv:2610.20699) als ungeprüft gekennzeichnet. Kernaussagen unverändert gültig.*
+
+
+## Experimenteller Prüfpfad: Quantum Galileo Interferometer (QGI), 2026 [R/T/H]
+
+**[R] Messung:** Dobkowski et al. (Science Advances 12, eaec8045, 02.09.2026), https://doi.org/10.1126/sciadv.aec8045, messen die relative Phase zweier kohärenter Rubidium-87-Wellenpakete: ein Referenzpaket wird gehalten, das zweite folgt einer ballistischen Bahn. Die Phase wird über die Spinpopulation ausgelesen. Rund 13 Oszillationen entsprechen etwa 80 rad; die Sichtbarkeit sinkt von etwa 80 % auf 20 % bei 2T=2 ms. Das Experiment ist mit quantenmechanischer Materie im klassischen äußeren Gravitationsfeld vereinbar. Es setzt die Gleichheit träger und schwerer Masse voraus und ist kein Nachweis quantisierter Gravitation.
+
+**[T] Modell:** Der Galilei-Transformationsphasenterm ist −m(g²t³/6+gzt)/ℏ. Zwischen idealisierten Endpunkten t=±T bei z=0 ergibt sich der Betrag mg²T³/(3ℏ), mit Gesamtzeit τ=2T also mg²τ³/(24ℏ). Reale Magnetpulse, Feldkrümmungen, Wellenpaketüberlapp und Auslese sind gesondert zu modellieren. Die folgenden selbst erstellten Diagramme zeigen nur idealisierte Größen und Argumentationsgrenzen, **keine Originalmessdaten**.
+
+![Idealisiertes Phasenwachstum aus der Standardformel](/images/kue/qgi-phase-20261231.svg)
+
+**[R/T/H] Drei unterschiedliche Forschungsfragen:** Der Diósi–Penrose-Test von Donadi et al. (https://doi.org/10.1038/s41567-020-1008-4) schließt eine natürliche parameterfreie Implementierung aus, nicht jedes Kollapsmodell. Bose et al. und Marletto–Vedral (https://doi.org/10.1103/PhysRevLett.119.240401; https://doi.org/10.1103/PhysRevLett.119.240402) schlagen einen Witness für gravitationsvermittelte Verschränkung zweier Massen vor; Interpretation setzt lokale Mediation, getrennte Anfangszustände und Kontrolle von Zusatzwechselwirkungen voraus. Van Raamsdonk (https://doi.org/10.1007/s10714-010-1034-0) untersucht Geometrie aus Verschränkung in holographischen Modellen; dies ist keine Messung kosmischer Emergenz.
+
+![Abgrenzung der vier Forschungsrichtungen](/images/kue/qgi-evidence-20261231.svg)
+
+**[H] Offene Modellfrage:** Kann eine gemeinsame Regelstruktur Quantenmaterie, gravitative Kopplung und Geometrie erzeugen? Eine reproduzierte QGI-Phase allein trennt keine solche Modellklasse von Standard-QM im externen Potential. Kein Beleg für Omnizedenz oder AVI. [Quellen- und Kontrollmatrix](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/research/2026-12-31-qgi/docs/research/KG-QGI-QUANTENGRAVITATION-20261231.md) (Review-Kandidat, Quellenumfang dort). 2026-12-31: Primär-PDF-Auszüge zu Gleichungen, Messung und Fig. 2–3 geprüft; Supplement/Rohdaten, DP-Varianten und BMV-Gegenpositionen noch nicht umfassend geprüft. Keine Veröffentlichung freigegeben.
